@@ -2,7 +2,7 @@
   "name": "todo",
   "version": "1.0.0",
   "private": true,
-  "homepage": "https://minimaltodo.com",
+  "homepage": "https://todo.kupfer.es",
   "scripts": {
     "start-local": "react-scripts start --host=0.0.0.0",
     "start": "react-scripts start",

@@ -56,7 +56,7 @@ return [
     |
     */
 
-    'url' => env('APP_URL', 'http://minimaltodo.com'),
+    'url' => env('APP_URL', 'https://todo.kupfer.es'),
 
     'asset_url' => env('ASSET_URL'),
 
